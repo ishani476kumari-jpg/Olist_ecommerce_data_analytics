@@ -1,0 +1,2 @@
+# Olist_ecommerce_data_analytics
+Ecommerce _data_analytics_project using postgreSQL and powerBI
